@@ -1,5 +1,5 @@
 
-const CACHE = 'tarelka-ui-v53';
+const CACHE = 'tarelka-ui-v54';
 
 const ASSETS = [
   './',
