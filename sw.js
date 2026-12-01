@@ -1,9 +1,10 @@
 
-const CACHE = 'tarelka-ui-v48';
+const CACHE = 'tarelka-ui-v50';
 
 const ASSETS = [
   './',
   './index.html',
+  './i18n.js',
   './student.html',
   './profile.html',
   './timetable.html',
